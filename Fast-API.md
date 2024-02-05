@@ -17,7 +17,8 @@ first step is to install the API through your terminal.
 
 
 ## Installation:
-`pip install fastapi` 
+```bash 
+pip install fastapi ```
 and `pip install postman`  
 (for VS code IDE)
 or 
