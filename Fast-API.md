@@ -19,3 +19,5 @@ or
 add `!` in the pip install package(for Colab notebook)
 then enter;
 `pip install "uvicorn[standard]"`
+## Example
+Create a file; `main.py `with:
