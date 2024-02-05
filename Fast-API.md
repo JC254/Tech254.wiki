@@ -13,5 +13,9 @@ How? Ensure you meet the following requirements:
 [VS code] (https://code.visualstudio.com/Download); [free online codebase: Google Colab](https://colab.research.google.com/)
 first step is to install the API through your terminal.
 ## Installation:
-`pip install fastapi` (for VS code IDE)
-or `!pip install fastapi`(for Colab notebook)
+`pip install fastapi` 
+(for VS code IDE)
+or 
+add `!` in the pip install package(for Colab notebook)
+then enter;
+`pip install "uvicorn[standard]"`
