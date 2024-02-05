@@ -14,6 +14,7 @@ How? Ensure you meet the following requirements:
 first step is to install the API through your terminal.
 ## Installation:
 `pip install fastapi` 
+and `pip install postman`  
 (for VS code IDE)
 or 
 add `!` in the pip install package(for Colab notebook)
@@ -22,6 +23,10 @@ then enter;
 ## Example
 Create a file; `main.py `with:
 
-from fastapi import FastAPI
+'''from fastapi import FastAPI 
+
+
+app = FastAPI()
+'''
 
 
