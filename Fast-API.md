@@ -6,10 +6,12 @@
 * Easy to use 
 * Short
 * Fast to code
-### This is used to communicate with the front end via postman: ### especially when you are focused on the back end development ### using Python programming language.
+### This is used to communicate with the front end via postman: especially when you are focused on the back-end development using Python programming language.
 How? Ensure you meet the following requirements:
-* Python 3.8+ [python_download_page](https://www.python.org/downloads/)
-* Python IDE 
-first step is to install the API through your terminal;
+* Python 3.8+ [Python download page] (https://www.python.org/downloads/)
+* Python IDE depending on your preference
+[VS code] (https://code.visualstudio.com/Download); [free online codebase: Google Colab](https://colab.research.google.com/)
+first step is to install the API through your terminal.
 ## Installation:
-pip install fastapi
+pip install fastapi (for VS code IDE)
+or !pip install fastapi (for Colab notebook)
