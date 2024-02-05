@@ -13,6 +13,9 @@ How? Ensure you meet the following requirements:
 * Python IDE depending on your preference
 [VS code] (https://code.visualstudio.com/Download); [free online codebase: Google Colab](https://colab.research.google.com/)
 first step is to install the API through your terminal.
+
+
+
 ## Installation:
 `pip install fastapi` 
 and `pip install postman`  
@@ -22,12 +25,8 @@ add `!` in the pip install package(for Colab notebook)
 then enter;
 `pip install "uvicorn[standard]"`
 ## Example
-Create a file; `main.py `with:
+# Create a file; `main.py `with:
 
-'''from fastapi import FastAPI 
-
-
-app = FastAPI()
-'''
-
+`from fastapi import FastAPI `
+`app = FastAPI()`
 
