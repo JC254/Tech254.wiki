@@ -6,9 +6,9 @@
 * Easy to use 
 * Short
 * Fast to code
-This is used to communicate with the front end via postman: especially when you are focused on the back end development using Python programming language.
-how? Ensure you meet the following requirements:
-* Python 3.8+
+### This is used to communicate with the front end via postman: ### especially when you are focused on the back end development ### using Python programming language.
+How? Ensure you meet the following requirements:
+* Python 3.8+ [python_download_page](https://www.python.org/downloads/)
 * Python IDE 
 first step is to install the API through your terminal;
 ## Installation:
